@@ -25,7 +25,7 @@
 #include "communication.h"
 #include "Protocol.h"
 
-#define VERSION 0013
+#define VERSION 0015
 
 
 
